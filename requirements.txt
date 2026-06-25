@@ -1,0 +1,21 @@
+# python 3.11
+
+# 데이터 처리
+numpy>=1.26.0
+openpyxl>=3.1.0
+pandas>=2.2.0
+
+# 머신러닝 / 텍스트 벡터화
+gensim>=4.3.0
+scikit-learn>=1.4.0
+scipy>=1.11.0
+
+# NLP
+jpype1>=1.5.0
+konlpy>=0.6.0
+lxml>=5.0.0
+nltk>=3.8.1
+
+# 시각화
+matplotlib>=3.8.0
+tqdm>=4.66.0

@@ -1,0 +1,59 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Jupyter notebook
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.json
+*.xlsx
+*.zip
+
+# Model files
+*.model
+*.kv
+*.vec
+*.bin
+*.gz
+eng_w2v
+*.npy
+*.npz
+
+# Result images
+*.png
+*.jpg
+*.jpeg
+*.svg
